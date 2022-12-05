@@ -1,2 +1,2 @@
-Lauri Leppik
-Elina Rinaldo
+* Lauri Leppik
+* Elina Rinaldo
