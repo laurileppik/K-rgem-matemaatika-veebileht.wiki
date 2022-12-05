@@ -1,1 +1,1 @@
-Tere tulemast Kõrgem-matemaatika-veebileht wikisse!
+See on kõrgema matemaatika veebilehe wiki!
